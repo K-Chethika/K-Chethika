@@ -331,12 +331,12 @@ to create practical, scalable, and data-driven solutions for real-world problems
 
 # 📊 GitHub Analytics
 
+# 📈 Contribution Activity
+
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=K-Chethika&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Chethika&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-
+  <img src="https://raw.githubusercontent.com/dulaagamage/dulaagamage/191ffabc3cad50b54da23fdff1c52c7a36487f91/profile/activity.svg"
+       alt="GitHub Contribution Activity"
+       width="100%" />
 </div>
 
 <br>
