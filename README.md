@@ -1,795 +1,167 @@
-<div align="center">
+# 👩‍💻 Hi, I'm Kavindi Chethika!
 
-<!-- Animated Typing Header -->
+### Software Engineering Undergraduate | Aspiring AI Engineer | Full-Stack Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=800&color=7CFFCB&center=true&vCenter=true&width=950&lines=Hey%2C+I'm+Kavindi+Chethika+%F0%9F%91%8B;Final-Year+Software+Engineering+Undergraduate+%F0%9F%92%BB;Aspiring+AI+Engineer+%F0%9F%A4%96;AI+%26+Data+Science+Enthusiast+%F0%9F%93%8A;Building+AI-Powered+%26+Data-Driven+Applications+%F0%9F%A7%A0;Turning+Data+%26+Ideas+Into+Real-World+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=160&color=gradient&text=KAVINDI%20CHETHIKA&fontColor=ffffff&fontSize=48&fontWeight=700&animation=fadeIn&stroke=7CFFCB&strokeWidth=1" />
-
-</div>
-
-<br>
-
-<p>
-  <strong>🤖 Aspiring AI Engineer</strong>
-  &nbsp; • &nbsp;
-  <strong>📊 Data Science Enthusiast</strong>
-  &nbsp; • &nbsp;
-  <strong>🌐 Full-Stack Developer</strong>
-</p>
-
-<p>
-  <em>Building intelligent and data-driven solutions that solve real-world problems.</em>
-</p>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=K-Chethika&label=PROFILE%20VIEWS&color=7CFFCB&style=for-the-badge" alt="Profile Views"/>
-
-<br><br>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6C9EFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Building+with+Python+%26+JavaScript;Learning+%E2%80%A2+Building+%E2%80%A2+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=6C9EFF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Building+with+Python+%26+JavaScript;Learning+%E2%80%A2+Building+%E2%80%A2+Improving)" alt="Typing SVG" />
+\</p>
 
 ---
 
-# 👩‍💻 About Me
+## ✨ A Little Developer Energy
 
-Hi! I'm **Kavindi Chethika**, a final-year Software Engineering undergraduate from Sri Lanka with a growing passion for **Artificial Intelligence, Data Science, intelligent systems, and modern application development**.
+I'm Kavindi Chethika, a Software Engineering undergraduate at the Open University of Sri Lanka 🇱🇰.
 
-I'm interested in combining:
+I'm passionate about building meaningful software solutions and exploring how Artificial Intelligence can solve real-world problems.
 
-**🤖 AI + 📊 Data Science + 💻 Software Engineering + ☁️ Cloud + 🌐 Full-Stack Development**
+I enjoy learning new technologies, experimenting with ideas, and turning concepts into practical applications.
 
-to create practical, scalable, and data-driven solutions for real-world problems.
-
-```text
-🎓 Final-Year Software Engineering Undergraduate
-🤖 Aspiring AI Engineer
-📊 Data Science Enthusiast
-🐍 Python & Machine Learning
-✨ Generative AI & AI Agents
-🌐 Full-Stack Developer
-☁️ Cloud Engineering Enthusiast
-🧠 Problem Solver
-🚀 Project-Based Learner
-🇱🇰 Sri Lanka
-```
-
-### 🌱 Currently Learning
-
-* 🤖 Artificial Intelligence & Machine Learning
-* 📊 Data Science & Data Analytics
-* ✨ Generative AI
-* 🔗 AI Agents & Agentic AI
-* 🐍 Python for AI & Data Science
-* 🌐 Full-Stack Web Development
-* ☁️ Cloud Engineering
-* 🗄️ Database Systems
-* ⚙️ Software Engineering & System Design
+- 🎓 Bachelor of Software Engineering Honours
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- ✨ Exploring Generative AI, LLMs & AI Agents
+- 🌐 Interested in Full-Stack Development
+- ☁️ Exploring Cloud Technologies
+- 🧠 Always curious about how technology works
+- 🚀 Learning by building real-world projects
 
 ---
 
-# 🎯 My Current Focus
+## 🧠 What I'm Exploring
 
-| Area                       | What I'm Focusing On                            |
-| -------------------------- | ----------------------------------------------- |
-| 🤖 Artificial Intelligence | AI fundamentals & intelligent applications      |
-| 🧠 Machine Learning        | ML concepts & practical implementation          |
-| 📊 Data Science            | Data analysis, insights & data-driven solutions |
-| ✨ Generative AI            | LLMs, prompting & AI applications               |
-| 🔗 AI Agents               | Agentic workflows & automation                  |
-| 🐍 Python                  | Python development for AI & Data Science        |
-| 🌐 Full-Stack              | Building complete web applications              |
-| ☁️ Cloud                   | Cloud-based application development             |
-| 🗄️ Databases              | SQL & NoSQL systems                             |
-
----
-
-# 🛠️ Technology Stack
-
-### 🤖 AI & Data Science
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python" />
-
-</p>
-
-<p align="center">
-
-<b>Python • Artificial Intelligence • Machine Learning • Data Science • Data Analysis • Generative AI • AI Agents</b>
-
-</p>
+| Area                       | Current Interests                         |
+| -------------------------- | ----------------------------------------- |
+| 🤖 Artificial Intelligence | AI fundamentals, intelligent applications |
+| 🧠 Machine Learning        | ML concepts and predictive models         |
+| ✨ Generative AI            | LLMs, prompt engineering, RAG             |
+| 🔗 Agentic AI              | AI agents and automation                  |
+| 🐍 Python                  | Programming and AI development            |
+| 📊 Data                    | Big Data and Data Analytics               |
+| 🌐 Web Development         | React, Node.js and REST APIs              |
+| ☁️ Cloud                   | AWS and cloud fundamentals                |
 
 ---
+
+## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
-
-</p>
-
----
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,javascript,html,css](https://skillicons.dev/icons?i=python,java,javascript,html,css)" />
+\</p>
 
 ### 🌐 Frontend & Backend
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,vite" />
-
-</p>
-
----
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,tailwind,vite](https://skillicons.dev/icons?i=react,nodejs,express,tailwind,vite)" />
+\</p>
 
 ### 🗄️ Databases
 
-<p align="center">
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
+\</p>
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+### 🤖 AI & Data
 
-</p>
+`Python` `Generative AI` `Gemini API` `LLMs` `AI Applications` `Big Data`
 
-<p align="center">
+### ☁️ Cloud & Development Tools
 
-<b>SQL • MongoDB • MySQL</b>
-
-</p>
-
----
-
-### ☁️ Cloud & Engineering
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=aws" />
-
-</p>
-
-<p align="center">
-
-<b>AWS • Cloud Computing • Scalable Applications</b>
-
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=aws,git,github,vscode,postman](https://skillicons.dev/icons?i=aws,git,github,vscode,postman)" /> \</p>
 
 ---
 
-### 🔧 Tools
+## 🚀 Featured Projects
 
-<p align="center">
+### 🎂 The Icing Room
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+A responsive cake shop website with product listings, authentication interfaces and an AI-powered chatbot.
 
-</p>
+**Technologies:** HTML, CSS, JavaScript, Node.js, Gemini API
 
----
+[View Repository](https://github.com/K-Chethika/The-Icing-Room-Cake-Shop)
 
-# 🚀 Featured Projects
+### 🎵 Spotify Clone
 
-<div align="center">
+A responsive Spotify-inspired music player interface built with modern frontend technologies.
 
-### ✨ Building • Learning • Experimenting • Improving ✨
+**Technologies:** React, JavaScript, Tailwind CSS, Vite
 
-</div>
+[View Repository](https://github.com/K-Chethika/Spotify-Clone)
 
----
+### 🏥 Carely – Hospital Management System
 
-## 🎂 The Icing Room — Cake Shop
+A collaborative hospital management application designed to organize healthcare workflows.
 
-<a href="https://github.com/K-Chethika/The-Icing-Room-Cake-Shop">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7CFFCB?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+**Technologies:** Next.js, TypeScript, PostgreSQL, Drizzle ORM
 
-> A modern and responsive e-commerce-style website for a premium cake shop, built from scratch using core web technologies.
+### 💰 Ontology-Driven Finance Assistant
 
-### ✨ Key Features
+A research project exploring ontology-driven Agentic RAG for personalized financial assistance.
 
-* 🏠 Attractive cake-shop landing page
-* 🎂 Cake product catalog
-* 💰 LKR-based pricing
-* 🔐 Registration & login interface
-* 🔑 Forgot-password interface
-* 🎨 Modern UI/UX
-* ✨ CSS animations & smooth transitions
-* 📐 CSS Grid & Flexbox layouts
+**Focus:** AI Agents, RAG, Ontologies, Financial Intelligence
 
-**Tech Stack**
+### 📚 Library Management System
 
-`HTML5` `CSS3` `JavaScript` `CSS Grid` `Flexbox` `Font Awesome`
+A Python application demonstrating object-oriented programming and library management operations.
 
-**Status:** 🟢 **Completed**
+**Technologies:** Python, OOP, File Handling
 
----
+[View Repository](https://github.com/K-Chethika/Library-Management-System)
 
-## 🎵 Spotify Clone
+### 🧮 Simple Python Calculator
 
-<a href="https://github.com/K-Chethika/Spotify-Clone">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7CFFCB?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+A command-line calculator demonstrating Python fundamentals, functions and exception handling.
 
-> A Spotify-inspired responsive music player interface built with React, Tailwind CSS and Vite.
-
-### ✨ Key Features
-
-* 🎧 Spotify-inspired UI
-* 🏠 Music-focused home page
-* 🎵 Song cards
-* 💿 Album cards
-* ▶️ Music player interface
-* ⏯️ Play / pause controls
-* ⏮️ Previous song control
-* ⏭️ Next song control
-* 📱 Responsive design
-* 🧩 Reusable React components
-* ⚡ Vite-powered development
-* 🎨 Tailwind CSS styling
-
-**Tech Stack**
-
-`React.js` `JavaScript` `Tailwind CSS` `Vite` `HTML5` `CSS3`
-
-**Status:** 🟢 **Completed**
+[View Repository](https://github.com/K-Chethika/Simple-Python-Calculator)
 
 ---
 
-## 📚 Library Management System
+## 📊 GitHub Analytics
 
-<a href="https://github.com/K-Chethika/Library-Management-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7CFFCB?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=K-Chethika&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=K-Chethika\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=K-Chethika&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=K-Chethika\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-> A menu-driven Python application demonstrating Object-Oriented Programming and practical library management operations.
-
-### ✨ Key Features
-
-* 📚 Display available books
-* ➕ Add new books
-* 📖 Issue books
-* 🔄 Return books
-* 👤 Borrower information tracking
-* 📅 Issue-date tracking
-* 💾 File-based data storage
-* 🖥️ Interactive command-line interface
-* 🧱 Object-Oriented Programming
-* 🛡️ User input validation
-
-**Tech Stack**
-
-`Python` `OOP` `Dictionaries` `File Handling` `Datetime` `CLI`
-
-**Status:** 🟢 **Completed**
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=K-Chethika&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=K-Chethika\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 🧮 Simple Python Calculator
+## 🎓 Education
 
-<a href="https://github.com/K-Chethika/Simple-Python-Calculator">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7CFFCB?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+**Bachelor of Software Engineering Honours**
 
-> A command-line calculator created to practice Python fundamentals, functions, loops, validation, and exception handling.
+Open University of Sri Lanka
 
-### ✨ Key Features
-
-* ➕ Addition
-* ➖ Subtraction
-* ✖️ Multiplication
-* ➗ Division
-* 🔢 Power operation
-* 🧮 Remainder operation
-* 🔄 Calculator reset
-* ❌ Program termination
-* 🛡️ Input validation
-* ⚠️ Error handling
-* 🚫 Division-by-zero handling
-* 🖥️ Interactive CLI
-
-**Tech Stack**
-
-`Python` `Functions` `Loops` `Conditional Logic` `Exception Handling`
-
-**Status:** 🟢 **Completed**
+Expected Graduation: 2028
 
 ---
 
-# 🤖 AI & Data Science Projects
+## 📜 Certifications & Learning
 
-## 💰 AI-Assisted Finance Tracker
-
-> A collaborative finance management application designed to help users track expenses, understand spending patterns, and receive AI-assisted financial insights.
-
-### ✨ Planned / Current Features
-
-* 💳 Expense management
-* 📊 Financial data visualization
-* 🤖 AI-assisted financial analysis
-* 📈 Spending pattern insights
-* 💡 Intelligent recommendations
-* 📱 User-friendly interface
-
-**Tech Stack**
-
-`React` `JavaScript` `AI` `Data Analysis` `Database`
-
-**Project Type:** 👥 Group Project
-
-**Status:** 🚧 **In Development**
+- AWS 101
+- Introduction to Artificial Intelligence
+- Use AI Responsibly
+- Discover the Art of Prompting
+- Maximize Productivity with AI Tools
 
 ---
 
-## 🏥 Carley Hospital Management System
+## 🎯 My Developer Goals
 
-> A collaborative web-based hospital management system designed to organize hospital information and simplify healthcare-related workflows.
-
-### ✨ Key Features
-
-* 🧑‍⚕️ Patient management
-* 👨‍⚕️ Doctor management
-* 📅 Appointment management
-* 🏥 Hospital information management
-* 🗄️ Database-driven system
-* 💻 Modern web interface
-
-**Tech Stack**
-
-`React` `JavaScript` `Database`
-
-**Project Type:** 👥 Group Project
-
-**Status:** 🚧 **In Development**
+- 🤖 Strengthen my AI and Machine Learning knowledge.
+- ✨ Build practical Generative AI applications.
+- 🔗 Explore Agentic AI and RAG systems.
+- 🐍 Improve Python programming skills.
+- 🌐 Build better full-stack applications.
+- ☁️ Develop cloud engineering knowledge.
+- 🚀 Contribute to meaningful software projects.
+- 🌍 Grow as a software engineer and work internationally.
 
 ---
 
-# 📌 Project Portfolio
+## 🤝 Let's Connect!
 
-<div align="center">
+\<p align="center">   \<a href="[https://www.linkedin.com/in/kavindichethika/](https://www.linkedin.com/in/kavindichethika/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/K-Chethika](https://github.com/K-Chethika)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
 
-| Project                          | Type          | Main Focus                  | Status         |
-| -------------------------------- | ------------- | --------------------------- | -------------- |
-| 🎂 **The Icing Room**            | 👤 Individual | E-Commerce / Frontend       | ✅ Completed    |
-| 🎵 **Spotify Clone**             | 👤 Individual | React / UI                  | ✅ Completed    |
-| 📚 **Library Management System** | 👤 Individual | Python / OOP                | ✅ Completed    |
-| 🧮 **Python Calculator**         | 👤 Individual | Python Fundamentals         | ✅ Completed    |
-| 💰 **AI Finance Tracker**        | 👥 Group      | AI / Data Science / Finance | 🚧 Development |
-| 🏥 **Carley Hospital**           | 👥 Group      | Healthcare / Web            | 🚧 Development |
+\<p align="center">   💙 Building today. Learning every day. Creating tomorrow. \</p>
 
-</div>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=K-Chethika&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Chethika&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=K-Chethika&theme=tokyonight&hide_border=true" width="70%" />
-
-</div>
-
----
-
-# 🎓 Education
-
-### 🎓 Bachelor of Software Engineering Honours
-
-**Open University of Sri Lanka**
-
-📅 **Expected Graduation: 2028**
-
-### 📚 Key Areas
-
-* Software Engineering
-* Web Application Development
-* Database Systems
-* Object-Oriented Programming
-* Python Programming
-* Artificial Intelligence
-* Data Science
-* Machine Learning
-* Cloud Computing
-* Mobile Application Development
-* Software Engineering Concepts
-
----
-
-# 📜 Certifications & Continuous Learning
-
-I'm continuously developing my skills through **courses, certifications, projects, experimentation, and hands-on development**.
-
-### 🤖 Artificial Intelligence & Data Science
-
-* Artificial Intelligence
-* Machine Learning
-* Data Science
-* Data Analytics
-* Generative AI
-* AI Agents & Agentic AI
-* Prompt Engineering
-* AI-powered application development
-
-### 💻 Software Engineering
-
-* Python
-* Java
-* JavaScript
-* React
-* Database Systems
-* Problem Solving
-* System Design Principles
-
-### ☁️ Cloud
-
-* Cloud Computing
-* AWS
-* Cloud-based application development
-* Scalable system concepts
-
-> **Learn → Build → Experiment → Improve → Repeat.**
-
----
-
-# 🎯 2026 Goals
-
-<div align="center">
-
-```text
-╔════════════════════════════════════════════════════╗
-║                    2026 GOALS                      ║
-╠════════════════════════════════════════════════════╣
-║ 🤖 Strengthen Artificial Intelligence fundamentals ║
-║ 🧠 Build stronger Machine Learning knowledge       ║
-║ 📊 Develop Data Science & Data Analytics skills    ║
-║ ✨ Learn Generative AI & AI Agents                 ║
-║ 🐍 Become stronger with Python for AI & Data       ║
-║ 🌐 Improve Full-Stack Development                  ║
-║ ☁️ Strengthen Cloud Engineering skills             ║
-║ 🚀 Build practical AI & data-driven projects       ║
-║ 💼 Gain industry experience                        ║
-║ 🧩 Improve algorithms & problem-solving            ║
-║ 📚 Continue learning through projects              ║
-╚════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-# 🧩 Areas of Interest
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=7CFFCB&center=true&vCenter=true&width=850&lines=Exploring+AI+%E2%80%A2+Data+Science+%E2%80%A2+Building+Intelligent+Systems;Engineering+Software+That+Solves+Real-World+Problems+%F0%9F%9A%80" alt="Areas of Interest"/>
-
-<br><br>
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-### 🤖
-
-**Artificial Intelligence**
-
-<br>
-
-Intelligent Applications
-AI-Powered Solutions
-AI Systems
-
-</td>
-
-<td align="center" width="25%">
-
-### 🧠
-
-**Machine Learning**
-
-<br>
-
-ML Fundamentals
-Predictive Models
-Data-Driven Solutions
-
-</td>
-
-<td align="center" width="25%">
-
-### 📊
-
-**Data Science**
-
-<br>
-
-Data Analysis
-Data Visualization
-Statistical Analysis
-Data-Driven Insights
-
-</td>
-
-<td align="center" width="25%">
-
-### ✨
-
-**Generative AI**
-
-<br>
-
-LLMs
-Prompt Engineering
-AI Applications
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-### 🔗
-
-**AI Agents**
-
-<br>
-
-Agentic AI
-AI Workflows
-Automation
-
-</td>
-
-<td align="center" width="25%">
-
-### 🐍
-
-**AI with Python**
-
-<br>
-
-Python Development
-Data Analysis
-Problem Solving
-
-</td>
-
-<td align="center" width="25%">
-
-### 💻
-
-**Software Engineering**
-
-<br>
-
-System Design
-OOP
-Software Architecture
-
-</td>
-
-<td align="center" width="25%">
-
-### 🌐
-
-**Full-Stack Development**
-
-<br>
-
-Web Applications
-React
-Backend Development
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-### ☁️
-
-**Cloud Engineering**
-
-<br>
-
-AWS
-Cloud Computing
-Scalable Systems
-
-</td>
-
-<td align="center" width="25%">
-
-### 📈
-
-**Data Analytics**
-
-<br>
-
-Data Insights
-Data Visualization
-Analytical Thinking
-
-</td>
-
-<td align="center" width="25%">
-
-### 🗄️
-
-**Data & Databases**
-
-<br>
-
-SQL
-MySQL
-MongoDB
-
-</td>
-
-<td align="center" width="25%">
-
-### 🚀
-
-**AI Applications**
-
-<br>
-
-Intelligent Systems
-Real-World Solutions
-Automation
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=7CFFCB&center=true&vCenter=true&width=700&lines=Learn+%E2%86%92+Build+%E2%86%92+Experiment+%E2%86%92+Improve;Turning+Data+%26+Ideas+Into+Intelligent+Solutions+%F0%9F%A7%A0" alt="Direction Animation"/>
-
-</div>
-
----
-
-# 🚀 What I'm Building Toward
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-🔍
-
-<br>
-
-<b>UNDERSTAND</b>
-
-<br><br>
-
-Understand real-world problems, requirements, user needs, and data before building a solution.
-
-</td>
-
-<td align="center" width="25%">
-
-🧠
-
-<br>
-
-<b>THINK</b>
-
-<br><br>
-
-Apply logical thinking, AI concepts, data science methods, and software engineering principles.
-
-</td>
-
-<td align="center" width="25%">
-
-🚀
-
-<br>
-
-<b>BUILD</b>
-
-<br><br>
-
-Create intelligent, scalable, and practical applications using AI, data, software, and cloud.
-
-</td>
-
-<td align="center" width="25%">
-
-📈
-
-<br>
-
-<b>IMPROVE</b>
-
-<br><br>
-
-Learn from every project, experiment with new technologies, and continuously improve.
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-🤖 **Artificial Intelligence**   •  
-📊 **Data Science**   •  
-💻 **Software Engineering**   •  
-☁️ **Cloud Engineering**
-
-<br><br>
-
-<i>
-
-I believe great developers are not defined only by the technologies they know,
-but by their ability to understand problems, work with data, think creatively,
-build practical solutions, and continuously learn and improve.
-
-</i>
-
-</div>
-
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/kavindichethika/">
-<img src="https://img.shields.io/badge/LinkedIn-Kavindi%20Chethika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:kavichethika26@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/K-Chethika">
-<img src="https://img.shields.io/badge/GitHub-K--Chethika-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 🚀 Building Today. Learning Every Day. Engineering the Future.
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CFFCB,100:7C3AED&height=120&section=footer"/>
-
-</div>
-
-<!-- ======================= END PROFILE ======================= -->
+\<p align="center">   \<i>"Great things are built one line of code at a time."\</i> \</p>
