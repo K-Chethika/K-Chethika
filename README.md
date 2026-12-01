@@ -330,11 +330,15 @@ to create practical, scalable, and data-driven solutions for real-world problems
 ---
 
 # 📊 GitHub Analytics
+
+### 📈 Contribution Activity
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/K-Chethika/K-Chethika/main/profile/activity.svg"
-       alt="Kavindi's GitHub Contribution Activity"
-       width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=K-Chethika&theme=tokyo-night&hide_border=true&area=true"
+       width="100%"
+       alt="Kavindi's GitHub Activity Graph" />
 </div>
+
 
 <br>
 
