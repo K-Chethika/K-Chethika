@@ -73,22 +73,6 @@ to create practical, scalable, and data-driven solutions for real-world problems
 
 ---
 
-# 🎯 My Current Focus
-
-| Area                       | What I'm Focusing On                            |
-| -------------------------- | ----------------------------------------------- |
-| 🤖 Artificial Intelligence | AI fundamentals & intelligent applications      |
-| 🧠 Machine Learning        | ML concepts & practical implementation          |
-| 📊 Data Science            | Data analysis, insights & data-driven solutions |
-| ✨ Generative AI            | LLMs, prompting & AI applications               |
-| 🔗 AI Agents               | Agentic workflows & automation                  |
-| 🐍 Python                  | Python development for AI & Data Science        |
-| 🌐 Full-Stack              | Building complete web applications              |
-| ☁️ Cloud                   | Cloud-based application development             |
-| 🗄️ Databases              | SQL & NoSQL systems                             |
-
----
-
 # 🛠️ Technology Stack
 
 ### 🤖 AI & Data Science
