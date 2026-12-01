@@ -426,14 +426,7 @@ Software Architecture
 
 </td>
 
-
-</tr>
-</table>
-
 <br>
-
-<table>
-<tr>
 
 <td align="center" width="25%">
 
