@@ -329,23 +329,6 @@ to create practical, scalable, and data-driven solutions for real-world problems
 
 ---
 
-# 📌 Project Portfolio
-
-<div align="center">
-
-| Project                          | Type          | Main Focus                  | Status         |
-| -------------------------------- | ------------- | --------------------------- | -------------- |
-| 🎂 **The Icing Room**            | 👤 Individual | E-Commerce / Frontend       | ✅ Completed    |
-| 🎵 **Spotify Clone**             | 👤 Individual | React / UI                  | ✅ Completed    |
-| 📚 **Library Management System** | 👤 Individual | Python / OOP                | ✅ Completed    |
-| 🧮 **Python Calculator**         | 👤 Individual | Python Fundamentals         | ✅ Completed    |
-| 💰 **AI Finance Tracker**        | 👥 Group      | AI / Data Science / Finance | 🚧 Development |
-| 🏥 **Carley Hospital**           | 👥 Group      | Healthcare / Web            | 🚧 Development |
-
-</div>
-
----
-
 # 📊 GitHub Analytics
 
 <div align="center">
@@ -364,89 +347,7 @@ to create practical, scalable, and data-driven solutions for real-world problems
 
 </div>
 
----
-
-# 🎓 Education
-
-### 🎓 Bachelor of Software Engineering Honours
-
-**Open University of Sri Lanka**
-
-📅 **Expected Graduation: 2028**
-
-### 📚 Key Areas
-
-* Software Engineering
-* Web Application Development
-* Database Systems
-* Object-Oriented Programming
-* Python Programming
-* Artificial Intelligence
-* Data Science
-* Machine Learning
-* Cloud Computing
-* Mobile Application Development
-* Software Engineering Concepts
-
----
-
-# 📜 Certifications & Continuous Learning
-
-I'm continuously developing my skills through **courses, certifications, projects, experimentation, and hands-on development**.
-
-### 🤖 Artificial Intelligence & Data Science
-
-* Artificial Intelligence
-* Machine Learning
-* Data Science
-* Data Analytics
-* Generative AI
-* AI Agents & Agentic AI
-* Prompt Engineering
-* AI-powered application development
-
-### 💻 Software Engineering
-
-* Python
-* Java
-* JavaScript
-* React
-* Database Systems
-* Problem Solving
-* System Design Principles
-
-### ☁️ Cloud
-
-* Cloud Computing
-* AWS
-* Cloud-based application development
-* Scalable system concepts
-
 > **Learn → Build → Experiment → Improve → Repeat.**
-
----
-
-# 🎯 2026 Goals
-
-<div align="center">
-
-```text
-╔════════════════════════════════════════════════════╗
-║                    2026 GOALS                      ║
-╠════════════════════════════════════════════════════╣
-║ 🤖 Strengthen Artificial Intelligence fundamentals ║
-║ 🧠 Build stronger Machine Learning knowledge       ║
-║ 📊 Develop Data Science & Data Analytics skills    ║
-║ ✨ Learn Generative AI & AI Agents                 ║
-║ 🐍 Become stronger with Python for AI & Data       ║
-║ 🌐 Improve Full-Stack Development                  ║
-║ ☁️ Strengthen Cloud Engineering skills             ║
-║ 🚀 Build practical AI & data-driven projects       ║
-║ 💼 Gain industry experience                        ║
-║ 🧩 Improve algorithms & problem-solving            ║
-║ 📚 Continue learning through projects              ║
-╚════════════════════════════════════════════════════╝
-```
 
 </div>
 
@@ -658,73 +559,6 @@ Automation
 </div>
 
 ---
-
-# 🚀 What I'm Building Toward
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-🔍
-
-<br>
-
-<b>UNDERSTAND</b>
-
-<br><br>
-
-Understand real-world problems, requirements, user needs, and data before building a solution.
-
-</td>
-
-<td align="center" width="25%">
-
-🧠
-
-<br>
-
-<b>THINK</b>
-
-<br><br>
-
-Apply logical thinking, AI concepts, data science methods, and software engineering principles.
-
-</td>
-
-<td align="center" width="25%">
-
-🚀
-
-<br>
-
-<b>BUILD</b>
-
-<br><br>
-
-Create intelligent, scalable, and practical applications using AI, data, software, and cloud.
-
-</td>
-
-<td align="center" width="25%">
-
-📈
-
-<br>
-
-<b>IMPROVE</b>
-
-<br><br>
-
-Learn from every project, experiment with new technologies, and continuously improve.
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
 <div align="center">
 
 🤖 **Artificial Intelligence**   •  
