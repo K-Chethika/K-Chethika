@@ -471,19 +471,6 @@ Software Architecture
 
 </td>
 
-<td align="center" width="25%">
-
-### 🌐
-
-**Full-Stack Development**
-
-<br>
-
-Web Applications
-React
-Backend Development
-
-</td>
 
 </tr>
 </table>
@@ -509,20 +496,6 @@ Scalable Systems
 
 <td align="center" width="25%">
 
-### 📈
-
-**Data Analytics**
-
-<br>
-
-Data Insights
-Data Visualization
-Analytical Thinking
-
-</td>
-
-<td align="center" width="25%">
-
 ### 🗄️
 
 **Data & Databases**
@@ -532,20 +505,6 @@ Analytical Thinking
 SQL
 MySQL
 MongoDB
-
-</td>
-
-<td align="center" width="25%">
-
-### 🚀
-
-**AI Applications**
-
-<br>
-
-Intelligent Systems
-Real-World Solutions
-Automation
 
 </td>
 
