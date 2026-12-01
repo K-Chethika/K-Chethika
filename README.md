@@ -559,12 +559,6 @@ Automation
 </div>
 
 ---
-<div align="center">
-
-🤖 **Artificial Intelligence**   •  
-📊 **Data Science**   •  
-💻 **Software Engineering**   •  
-☁️ **Cloud Engineering**
 
 <br><br>
 
