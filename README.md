@@ -562,7 +562,7 @@ Automation
 
 <br><br>
 
-<i>
+<i align="center" width="25%">
 
 I believe great developers are not defined only by the technologies they know,
 but by their ability to understand problems, work with data, think creatively,
