@@ -331,12 +331,10 @@ to create practical, scalable, and data-driven solutions for real-world problems
 
 # 📊 GitHub Analytics
 
-# 📈 Contribution Activity
+### 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/dulaagamage/dulaagamage/191ffabc3cad50b54da23fdff1c52c7a36487f91/profile/activity.svg"
-       alt="GitHub Contribution Activity"
-       width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=K-Chethika&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Kavindi's GitHub Activity Graph" />
 </div>
 
 <br>
