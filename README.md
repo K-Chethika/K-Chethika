@@ -391,22 +391,6 @@ Predictive Models
 Data-Driven Solutions
 
 </td>
-
-<td align="center" width="25%">
-
-### 📊
-
-**Data Science**
-
-<br>
-
-Data Analysis
-Data Visualization
-Statistical Analysis
-Data-Driven Insights
-
-</td>
-
 <td align="center" width="25%">
 
 ### ✨
@@ -428,35 +412,6 @@ AI Applications
 
 <table>
 <tr>
-
-<td align="center" width="25%">
-
-### 🔗
-
-**AI Agents**
-
-<br>
-
-Agentic AI
-AI Workflows
-Automation
-
-</td>
-
-<td align="center" width="25%">
-
-### 🐍
-
-**AI with Python**
-
-<br>
-
-Python Development
-Data Analysis
-Problem Solving
-
-</td>
-
 <td align="center" width="25%">
 
 ### 💻
