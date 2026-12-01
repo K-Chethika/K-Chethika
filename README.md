@@ -560,8 +560,6 @@ Automation
 
 ---
 
-<br><br>
-
 <i align="center" width="25%">
 
 I believe great developers are not defined only by the technologies they know,
